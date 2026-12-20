@@ -1,0 +1,18 @@
+{
+  "name": "print-sales",
+  "private": true,
+  "type": "module",
+  "description": "Marketing agent for Bambu Lab P2S print jobs",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "agent-sdk dev"
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.8.4",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "6.0.3"
+  }
+}
